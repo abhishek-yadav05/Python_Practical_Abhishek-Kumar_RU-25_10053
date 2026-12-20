@@ -1,0 +1,13 @@
+==================================================================
+                      MONTHLY PAYROLL REPORT                      
+==================================================================
+ID    Name        Dept        Type                        Salary
+------------------------------------------------------------------
+101   Anita       CS          FullTimeEmployee         83,000.00
+102   Rahul       Maths       FullTimeEmployee         74,500.00
+201   Sneha       Physics     PartTimeEmployee         64,000.00
+202   Vikram      CS          PartTimeEmployee         48,750.00
+301   Pooja       CS          Intern                   12,000.00
+302   Karan       Maths       Intern                    7,200.00
+------------------------------------------------------------------
+TOTAL EXPENDITURE                                       289,450.00
